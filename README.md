@@ -98,8 +98,4 @@ Die Aussagekraft der Ergebnisse ist zudem durch den Erhebungszeitpunkt, möglich
 
 ## Datenschutz und Ethik
 
-Die Analyse dient der Identifikation übergreifender Antwortmuster und nicht der individuellen Bewertung oder medizinischen Diagnose einzelner Beschäftigter.
-
-Die Ergebnisse sollen ausschließlich zur Entwicklung unterstützender und präventiver Maßnahmen verwendet werden. Eine Verwendung zur Überwachung, Stigmatisierung oder Benachteiligung von Beschäftigten ist nicht vorgesehen.
-
-Die ursprünglichen Befragungsdaten und individuellen Clusterzuordnungen werden in diesem Repository nicht bereitgestellt.
+Die Analyse dient der Erkennung von Antwortmustern und der Ableitung betrieblicher Präventionsmaßnahmen. Sie dient nicht der individuellen Bewertung oder Diagnose von Beschäftigten. Die ursprünglichen Befragungsdaten und individuellen Clusterzuordnungen werden nicht im Repository veröffentlicht.
